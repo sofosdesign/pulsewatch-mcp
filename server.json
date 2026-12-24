@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.sofosdesign/pulsewatch-mcp",
+  "title": "PulseWatch — Zero-Token AI-Agent, GEO & B2B Intelligence",
+  "description": "Zero-AI-token GEO auditor, B2B domain MX/SPF/DMARC & tech-stack verifier, company dossier, PDF table extractor, and sleep-until-change webhooks for AI agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://pulsewatch-api-eemh.onrender.com",
+  "repository": {
+    "url": "https://github.com/sofosdesign/pulsewatch-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?actors=pulsewatch-labs/pulsewatch-geo-auditor,pulsewatch-labs/pulsewatch-domain-verifier,pulsewatch-labs/pulsewatch-change-detector,pulsewatch-labs/pulsewatch-pdf-extractor,pulsewatch-labs/pulsewatch-intel-suite"
+    }
+  ]
+}

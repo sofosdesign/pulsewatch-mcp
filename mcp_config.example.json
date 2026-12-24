@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "pulsewatch": {
+      "url": "https://mcp.apify.com?actors=pulsewatch-labs/pulsewatch-geo-auditor,pulsewatch-labs/pulsewatch-domain-verifier,pulsewatch-labs/pulsewatch-change-detector,pulsewatch-labs/pulsewatch-pdf-extractor,pulsewatch-labs/pulsewatch-intel-suite",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
